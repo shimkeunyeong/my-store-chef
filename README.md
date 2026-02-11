@@ -14,6 +14,8 @@ Google **Gemini 2.5 Flash API**와 **FAISS 벡터 검색 (RAG)**을 결합해
 | v1 | 고객 분석 및 마케팅 채널 추천 |
 | v2 | 재방문율 분석 및 향상 전략 |
 | v3 | 요식업 매장의 약점 진단 및 개선 아이디어 |
+| v4 | 배달 도입 성공 확률 예측 및 실행 제안 |
+| v5 | 분식점 맞춤 상태 분석 및 홍보 게시글 생성 |
 
 ---
 
@@ -30,7 +32,7 @@ crazy/
 │   ├── paths.py                  (경로 상수 정의)  
 │   ├── data_loader.py            (데이터 로드 및 전처리)  
 │   ├── rag_engine.py             (RAG + Gemini 핵심 엔진)  
-│   ├── report_generator.py       (v0~v3 통합 진입점)  
+│   ├── report_generator.py       (v0~v4 통합 진입점)  
 │   └── vector_dbs/               (버전별 벡터 DB 저장소)  
 │       ├── shared/               (공통 세그먼트 임베딩)  
 │       │   ├── marketing_segments.faiss  
@@ -55,11 +57,17 @@ crazy/
 │   │   ├── office_features.pkl  
 │   │   ├── office_kmeans.pkl  
 │   │   └── office_scaler.pkl  
-│   └── _3_final/                 (약점 진단 실험)  
-│       ├── report_generator3.py  
-│       ├── assets3/  
-│       ├── clusters_k4_baseline/  
-│       └── timeseries_models/  
+│   ├── _3_final/                 (약점 진단 실험)  
+│   │   ├── report_generator3.py  
+│   │   ├── assets3/  
+│   │   ├── clusters_k4_baseline/  
+│   │   └── timeseries_models/  
+│   ├── _4_final/                 (배달 도입 예측 모델)  
+│   │   └── delivery_prediction.py  
+│   └── _5_final/                 (분식점 상태/홍보 콘텐츠 모듈)  
+│       ├── store_lookup.py  
+│       ├── data_loader.py  
+│       └── formatter.py  
 │  
 └── requirements.txt  
 
